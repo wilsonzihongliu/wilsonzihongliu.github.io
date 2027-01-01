@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zihong Liu — AI for Equity Research</title>
+<meta name="description" content="I build small, domain-specific models for equity research. Does a new contract change the thesis?">
+<meta property="og:title" content="Zihong Liu — AI for Equity Research">
+<meta property="og:description" content="I build small, domain-specific models for equity research. Does a new contract change the thesis?">
+<meta property="og:image" content="https://wilsonzihongliu.github.io/small-models.jpg">
+<meta property="og:url" content="https://wilsonzihongliu.github.io/equities/">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<script defer src="../site.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5h18A1.5 1.5 0 0 1 22.5 3v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3A1.5 1.5 0 0 1 3 1.5M5 9h3v10H5zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6M10 9h3v1.4c.7-1 1.7-1.7 3.2-1.7 3 0 3.8 1.8 3.8 4.6V19h-3v-5.2c0-1.4-.3-2.5-1.9-2.5S13 12.6 13 14v5h-3z"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1A11 11 0 0 0 8.5 22.44c.55.1.75-.24.75-.53v-2.13c-3.06.66-3.7-1.29-3.7-1.29-.5-1.27-1.22-1.61-1.22-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.91.1-.71.38-1.2.69-1.47-2.45-.28-5.02-1.22-5.02-5.44 0-1.2.43-2.19 1.13-2.96-.11-.28-.49-1.4.11-2.92 0 0 .93-.3 3.03 1.13a10.53 10.53 0 0 1 5.53 0c2.1-1.43 3.03-1.13 3.03-1.13.6 1.52.22 2.64.1 2.92.72.77 1.14 1.76 1.14 2.96 0 4.23-2.58 5.16-5.03 5.43.4.35.75 1.02.75 2.06v3.08c0 .29.2.64.76.53A11 11 0 0 0 12 1"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></symbol>
+</svg>
+<header class="wrap">
+<a class="logo" href="../" aria-label="Zihong Liu, home"><img width="51" height="32" src="../mark.svg" alt=""></a>
+<nav aria-label="Main"><a href="#work">Work</a><a class="story-nav" href="#about">My story</a><a class="notes-link" href="#notes">Notes</a></nav>
+<a class="pill" href="#contact"><svg><use href="#mail"/></svg>Get in touch</a>
+</header>
+<main class="wrap">
+<section class="hero" aria-labelledby="name">
+<div class="intro">
+<div class="discipline">AI Engineering <span>/</span> Equities</div>
+<h1 id="name">Zihong Liu</h1>
+<p class="lead">I build small, domain-specific models for equity research.</p><p class="summary">I trained a <a href="#classifier">financial news classifier</a> and built <a href="#beta">Beta</a> to track changes in an investment thesis. My <a href="../#research">current research</a> asks when a disruption in a physical network warrants revisiting a company forecast.</p>
+<div class="social">
+<a href="https://www.linkedin.com/in/wilsonzihongliu/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+<a href="https://github.com/wilsonzihongliu" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a>
+<a href="mailto:wilsonzihongliu@outlook.com"><svg><use href="#mail"/></svg>Email</a>
+</div>
+</div>
+<div class="portrait"><img src="../moments/zihong.webp" alt="Portrait of Zihong Liu" width="1000" height="1500" fetchpriority="high"></div>
+</section>
+
+
+<section id="work" class="block">
+<div class="section-head"><h2>Selected work</h2>
+<div class="filters" role="navigation" aria-label="Areas of focus"><a href="../">Overview</a><a href="../equities/" aria-current="page">Equities</a><a href="../private-equity/">Private markets</a><a href="../ai-research/">AI research</a><a href="#agents">Small-model agents</a><a href="../#agent-safety">Agent safety</a></div></div>
+<div class="grid">
+<a class="project" data-kind="project" href="#beta"><div class="cover"><img src="../beta.svg" alt=""></div><div class="meta">Project · 2025–26</div><h3>Beta</h3><p>I built an agent that ties each change in an investment thesis to its sources and keeps the earlier reasoning available for review.</p></a>
+<a class="project" data-kind="research" href="#news"><div class="cover"><img src="../news.svg" alt=""></div><div class="meta">Research · 2026</div><h3>From news to prices</h3><p>A model can read a headline correctly. Does that help explain where the stock price goes?</p></a>
+<a class="project" data-kind="research" href="#screening"><div class="cover"><img src="../screening.svg" alt=""></div><div class="meta">Best Poster · ICAIF workshop</div><h3>Who gets a first call?</h3><p>How agent review put two funded startups in the top ten while hurting the overall ranking.</p></a>
+</div>
+</section>
+<section class="block journey" id="about" aria-labelledby="journey-title">
+  <h2 id="journey-title">From sourcing deals to building Beta</h2>
+  <p class="journey-intro">I’ve looked at investments from Shenzhen to Munich and worked alongside traders in Shanghai. One question connects those experiences. When the next report comes in, which part of the investment case should actually change?</p>
+  <div class="timeline" role="tablist" aria-label="My story">
+    <button id="tab-miracleplus" role="tab" aria-selected="false" aria-controls="miracleplus" tabindex="-1"><img src="../moments/team.webp" loading="lazy" alt=""><span>2023<b>MiraclePlus</b><small aria-hidden="true">Sourcing</small></span></button>
+    <button id="tab-micro-connect" role="tab" aria-selected="false" aria-controls="micro-connect" tabindex="-1"><img src="../moments/shenzhen.webp" loading="lazy" alt=""><span>2023<b>Micro Connect</b><small aria-hidden="true">Retail</small></span></button>
+    <button id="tab-linear" role="tab" aria-selected="false" aria-controls="linear" tabindex="-1"><img src="../moments/techspace.webp" loading="lazy" alt=""><span>2024–25<b>Linear Capital</b><small aria-hidden="true">AI demo</small></span></button>
+    <button id="tab-kpmg" role="tab" aria-selected="false" aria-controls="kpmg" tabindex="-1"><img src="../moments/strategy.webp" loading="lazy" alt=""><span>2025<b>KPMG</b><small aria-hidden="true">Strategy</small></span></button>
+    <button id="tab-icaif" role="tab" aria-selected="true" aria-controls="icaif"><img src="../moments/milan.webp" loading="lazy" alt=""><span>2026<b>ACM ICAIF</b><small aria-hidden="true">Milan</small></span></button>
+  </div>
+  <div class="chapter" id="miracleplus" role="tabpanel" aria-labelledby="tab-miracleplus" tabindex="0" hidden>
+    <img src="../moments/team.webp" alt="The team in front of the blue MiraclePlus Demo Day backdrop">
+    <div><div class="meta">MiraclePlus · Spring Demo Day 2023</div>
+    <h3>Who deserves a closer look?</h3>
+    <p>As an investment analyst at MiraclePlus, I sourced around 20 projects across foundation models and AI applications. Finding companies was only the first decision. Which founders should the team spend time with?</p>
+    <p>Years later, I came back to that question with a different tool. If an AI agent changed the order in which we read pitches, which founders would get a call?</p>
+    <a href="#screening">Explore our screening study</a></div>
+  </div>
+  <div class="chapter" id="micro-connect" role="tabpanel" aria-labelledby="tab-micro-connect" tabindex="0" hidden>
+    <img src="../moments/shenzhen.webp" alt="At the Micro Connect office in Shenzhen">
+    <div><div class="meta">Micro Connect · Shenzhen · Summer 2023</div>
+    <h3>What does a good store look like?</h3>
+    <p>At Micro Connect, I used Python to compare operating data across 332 consumer brands. For 60 potential investments, I worked through store economics and cash flow.</p>
+    <p>Two stores can report the same sales and have very different payback periods. Rent alone can change the answer. That’s the level of detail I want a research tool to keep within reach.</p></div>
+  </div>
+  <div class="chapter" id="linear" role="tabpanel" aria-labelledby="tab-linear" tabindex="0" hidden>
+    <img src="../moments/techspace.webp" alt="An AI application demo at a Techspace hackathon">
+    <div><div class="meta">Linear Capital · 2024–25</div>
+    <h3>From a pitch to a working demo</h3>
+    <p>At Linear Capital in Munich, I researched ten European deep-tech sectors and 25 research institutions. I was looking for ideas that could make the trip from a lab to a paying customer.</p>
+    <p>During that internship I joined an AI applications hackathon at Techspace. It’s a useful way to look at a product from the other side. What can someone actually get done with the demo in front of them?</p></div>
+  </div>
+  <div class="chapter" id="kpmg" role="tabpanel" aria-labelledby="tab-kpmg" tabindex="0" hidden>
+    <img src="../moments/strategy.webp" alt="People before Strategy, printed on a KPMG Advisory team item">
+    <div><div class="meta">KPMG Advisory · Summer 2025</div>
+    <h3>Which number would change the plan?</h3>
+    <p>In strategy consulting, I studied China’s fuel retailers. If demand for petrol weakens, what would make a service station’s other businesses worth expanding?</p>
+    <p>I compared fuel sales, franchise operations and non-fuel retail, then helped turn six initiatives into measurable targets. I use a similar question in Beta. What would I need to observe to revise this claim?</p>
+    <a href="#beta">See how Beta tracks a thesis</a></div>
+  </div>
+  <div class="chapter" id="icaif" role="tabpanel" aria-labelledby="tab-icaif" tabindex="0">
+    <img src="../moments/milan.webp" alt="At ACM ICAIF 2026 at Bocconi University in Milan">
+    <div><div class="meta">ACM ICAIF · Milan · November 2026</div>
+    <h3>Which ten pitches would you read?</h3>
+    <p>At MiraclePlus, I sourced AI startups. In Milan, I presented our research on how AI agents screen startups.</p>
+    <p>Across 113 startups, agent review moved two companies with qualifying financings into the top ten, even as the overall ranking got worse. So I’d start by asking a deal team how many files they actually read.</p>
+    <p>Our work won Best Poster at the AI in Private Markets workshop.</p>
+    <a href="#screening">Compare the two rankings</a></div>
+  </div>
+  <div class="bridge">
+    <h3>Why I built Beta</h3>
+    <div><p>At <a href="#classifier">Zanista AI in London</a>, I built a pipeline that grouped 3.16 million financial news records into about 1.05 million events. At <a href="#desk">Blue Tulip in Shanghai</a>, I saw the same problem from an investor’s desk. A story can appear ten times and still leave the most important question unanswered.</p>
+    <p>I built <a href="#beta">Beta</a> because I want to decide for myself what counts as signal. I want the agent to flag risks I might overlook, especially evidence that goes against a position I already hold.</p>
+    <p class="education">I studied Sciences and Engineering at UCL and am completing an MSc in Data Science and Machine Learning at LSE.</p></div>
+  </div>
+</section>
+
+<section class="block experiment"><div><div class="meta">Illustrative analyst workflow</div><h2>Does a new contract change the thesis?</h2></div>
+ <div class="demo"><div class="steps" role="group" aria-label="Inside Beta"><button aria-pressed="true">Thesis</button><button aria-pressed="false">New evidence</button><button aria-pressed="false">Decision</button></div><div aria-live="polite"><div class="stage"><h3>A launch provider can increase its flight cadence.</h3><p>Write down the claim before looking at today’s news. The evidence to watch is the time between completed launches. Keep the original wording so it can be checked later.</p></div><div class="stage" hidden><h3>The company announces a multi-year contract.</h3><p>A new customer has committed to buying launches. That strengthens the case for demand. It says little about whether the company can turn a rocket around faster.</p></div><div class="stage" hidden><h3>Keep the capacity thesis pending.</h3><p>Attach the announcement to the demand thesis. Leave the capacity claim open and revisit it after the next launch. This gives the next analyst a record of what changed and why.</p></div></div></div></section>
+ <section class="block" id="notes">
+<h2>Research notes</h2>
+<details><summary>What would make me change my mind?</summary>
+<p>Say I think a company can launch more frequently this year. A new contract comes in. It’s tempting to file it under “thesis confirmed.” But a contract tells me about demand. To test launch capacity, I’d want to see the time between launches shorten.</p><p>That distinction is why I keep the exact claim alongside its sources in Beta. I want to be able to look back and see whether I changed my mind or quietly changed the question.</p>
+<a href="#beta">Explore Beta</a></details>
+<details><summary>What should a research agent remember?</summary>
+<p>A contract announcement might change my estimate of demand while leaving my estimate of production capacity untouched. Could an agent keep those beliefs separate as it reads a stream of filings?</p>
+<p>Two ideas are useful here. Ha and Schmidhuber’s <a href="https://worldmodels.github.io/" target="_blank" rel="noopener">World Models</a> compresses observations and models how they evolve. In <a href="https://arxiv.org/abs/2301.08243" target="_blank" rel="noopener">I-JEPA</a>, Assran, LeCun and colleagues predict representations of unseen image regions from the visible context.</p>
+<p>For Beta, I’d test a narrower question. Give an agent a dated set of claims and a new filing. Can it identify which claim needs revising, cite the passage and leave unrelated claims alone? I’d score unnecessary revisions as well as missed ones.</p>
+<a href="#beta">Explore Beta</a></details>
+<details><summary>Can a good research tool survive a bad trade?</summary>
+<p>A profitable trade can hide a bad explanation. A loss can make a sound decision look careless. When I review a trade, I want to reconstruct what I could have known at the time.</p><p>I’d start by hiding the price chart. Did the agent find the source that mattered? Did it flag the evidence against my view? Only then would I put the chart back and look at the outcome.</p><a href="mailto:wilsonzihongliu@outlook.com?subject=Reviewing%20investment%20decisions">Share how you review decisions</a></details>
+<details><summary>When should an agent ask for more evidence?</summary>
+<p>If a startup’s website doesn’t mention retention, a second agent reading the same page still won’t know whether customers stay. Yet a longer debate can make a ranking sound more convincing.</p><p>After our screening experiment, the next comparison I’d make is simple. Give one group another round of debate and the other one additional source. Which changes the ranking for the right reasons?</p><a href="#screening">Read the experiment</a></details>
+</section>
+<section class="block about" id="contact"><h2>Get in touch<span>.</span></h2><div>
+<p>If you lead an equity research team, how do you keep track of what changed between earnings calls? I’d love to hear which part of an analyst’s day you’d most like an engineer to sit in on.</p>
+<div class="contact-line"><a class="address" href="mailto:wilsonzihongliu@outlook.com">wilsonzihongliu@outlook.com</a><button class="copy" data-copy="email" aria-label="Copy email address"><svg><use href="#copy"/></svg></button></div>
+<a class="network" href="https://www.linkedin.com/in/wilsonzihongliu/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>Connect on LinkedIn</a>
+</div></section>
+</main><template id="news-figure"><button type="button" class="workflow" data-figure="news" data-title="Financial news workflow" aria-label="Enlarge financial news workflow" aria-haspopup="dialog">
+ <img loading="lazy" src="../figures/news.png" width="2550" height="1890" alt="The historical novelty measure and the current article evidence check feed three separate price adjustment tests.">
+ <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M10.5 7.5v6m-3-3h6M16 16l5 5"/></svg>Enlarge figure</span>
+ </button></template><template id="sourcing-figure"><button type="button" class="workflow" data-figure="sourcing" data-title="Private markets screening workflow" aria-label="Enlarge private markets screening workflow" aria-haspopup="dialog">
+ <img loading="lazy" src="../figures/sourcing.jpg" width="1536" height="459" alt="Dated evidence goes through a probabilistic screen. Uncertain cases go to a bull, a bear and a judge before both groups are merged into one ranked queue.">
+ <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M10.5 7.5v6m-3-3h6M16 16l5 5"/></svg>Enlarge figure</span>
+ </button></template>
+<footer class="wrap"><span>© 2026 Zihong Liu</span><a href="#top">Back to top</a></footer>
+<dialog id="reader" aria-labelledby="story-title">
+<div class="actions"><button class="copy" data-copy="link"><svg><use href="#copy"/></svg>Copy link</button><button class="close" aria-label="Close article"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
+<article></article>
+</dialog>
+<dialog id="viewer" aria-labelledby="view-title">
+<div class="view-tools"><h2 id="view-title">Paper workflow</h2>
+<div class="zoom-controls"><button aria-label="Zoom out" id="shrink">−</button><button id="fit">Fit</button><button aria-label="Zoom in" id="grow">+</button></div>
+<button type="button" class="close-figure" aria-label="Close figure"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
+<div class="figure-scroll" tabindex="0" role="region" aria-label="Scrollable workflow diagram"><img alt=""></div>
+<p class="viewer-hint">Swipe to explore. Tap Fit for the full diagram.</p>
+</dialog>
+<div role="status" id="feedback"></div>
+</body>
+</html>
